@@ -17,7 +17,7 @@ Data cleaning and outlier analysis of a used cars sales dataset with pandas, wit
 ## Files
 
 - cars_sale.csv - raw data
-- project_cars_sale.py - the script
+- cars_sales_analysis.py - the script
 - cars_sale_cleaned.xlsx - cleaned data (output)
 - price_before_after.png - the chart (output)
 
@@ -29,4 +29,4 @@ Python, pandas, numpy, matplotlib
 
 pip install pandas numpy matplotlib openpyxl
 
-python project_cars_sale.py
+python cars_sales_analysis.py
