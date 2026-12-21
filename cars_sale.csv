@@ -1,0 +1,103 @@
+car_id,brand,model,year,price_egp,mileage_km,fuel_type,transmission,color,city,sale_date
+CAR-1001,Skoda,Octavia,2024,616000.0,32000.0,Petrol,Manual,Beige,Port Said,8/24/2025
+CAR-1002,Mercedes,C180,2015,668000.0,,Petrol,Manual,Red,Cairo,11/6/2024
+CAR-1003,BMW,320i,2022,520000.0,73000.0,Electric,Manual,Red,Cairo,9/22/2025
+CAR-1004,Renault,Megane,2012,3500000.0,113000.0,Petrol,Automatic,White,Port Said,7/13/2024
+CAR-1005,Nissan,Qashqai,2024,598000.0,21000.0,Petrol,Automatic,Silver,Port Said,6/15/2025
+CAR-1006,Toyota,Corolla,2012,564000.0,255000.0,Diesel,Automatic,Beige,Giza,10/11/2024
+CAR-1007,Kia,Rio,2020,,68000.0,Petrol,Manual,White,Giza,6/9/2025
+CAR-1008,Chevrolet,Aveo,2013,551000.0,159000.0,Petrol,Manual,Beige,Cairo,1/30/2025
+CAR-1009,Kia,Cerato,2016,590000.0,152000.0,Electric,Automatic,Grey,Giza,1/19/2025
+CAR-1010,Mitsubishi,Lancer,2016,638000.0,,Petrol,Manual,Silver,Aswan,10/3/2024
+CAR-1011,Toyota,Corolla,2023,626000.0,28000.0,Petrol,Automatic,White,Cairo,5/17/2024
+CAR-1012,Toyota,Yaris,2024,95000.0,31000.0,Electric,Automatic,Black,Port Said,6/30/2024
+CAR-1013,Renault,Megane,2016,524000.0,96000.0,Electric,Automatic,White,Luxor,3/5/2025
+CAR-1014,Fiat,Tipo,2016,529000.0,119000.0,Petrol,Manual,Black,Alexandria,8/29/2025
+CAR-1015,Chevrolet,Aveo,2013,670000.0,129000.0,Diesel,Automatic,White,Aswan,8/6/2024
+CAR-1016,Nissan,Sunny,2022,644000.0,35000.0,Petrol,Automatic,Blue,Mansoura,4/2/2024
+CAR-1017,Toyota,Corolla,2021,698000.0,88000.0,Petrol,Automatic,Grey,Alexandria,4/9/2025
+CAR-1018,Chevrolet,Aveo,2015,654000.0,110000.0,Petrol,Automatic,Black,Mansoura,11/14/2024
+CAR-1019,Hyundai,Accent,2016,554000.0,139000.0,Hybrid,Manual,Grey,CAIRO,5/9/2025
+CAR-1020,Hyundai,Elantra,2013,658000.0,207000.0,Petrol,Automatic,Blue,Luxor,9/18/2024
+CAR-1021,Kia,Rio,2023,628000.0,52000.0,Petrol,Automatic,Black,Giza,5/17/2025
+CAR-1022,Hyundai,Tucson,2017,610000.0,150000.0,Hybrid,Automatic,White,Tanta,10/31/2025
+CAR-1023,Kia,Cerato,2016,563000.0,78000.0,Petrol,Automatic,Grey,Mansoura,3/11/2024
+CAR-1024,Toyota,Yaris,2011,600000.0,182000.0,Hybrid,Automatic,Black,Giza,1/12/2025
+CAR-1025,Chevrolet,Optra,2014,593000.0,155000.0,Electric,Automatic,Red,Alexandria,11/3/2025
+CAR-1026,Mitsubishi,Lancer,2011,640000.0,229000.0,Electric,Automatic,White,Cairo,1/1/2025
+CAR-1027,BMW,320i,2012,606000.0,120000.0,Petrol,Manual,White,Giza,11/14/2024
+CAR-1028,Skoda,Octavia,2021,4800000.0,,Petrol,Automatic,White,Port Said,5/12/2024
+CAR-1029,Toyota,RAV4,2023,565000.0,24000.0,Hybrid,Manual,Red,Luxor,5/26/2025
+CAR-1030,Chevrolet,Aveo,2010,621000.0,139000.0,Petrol,Automatic,White,Tanta,3/23/2024
+CAR-1031,Fiat,Tipo,2020,622000.0,117000.0,Diesel,Automatic,Grey,Giza,8/17/2025
+CAR-1032,Renault,Megane,2010,561000.0,278000.0,Diesel,Manual,Black,Giza,3/30/2024
+CAR-1033,Renault,Logan,2025,547000.0,8000.0,Petrol,Manual,Blue,Mansoura,1/11/2025
+CAR-1034,Renault,Megane,2015,646000.0,144000.0,Diesel,Automatic,Black,Aswan,11/6/2025
+CAR-1035,Chevrolet,Aveo,2018,623000.0,143000.0,Petrol,Manual,Grey,Mansoura,3/17/2025
+CAR-1036,Mitsubishi,Lancer,2020,593000.0,58000.0,Diesel,Automatic,Beige,Cairo,5/17/2024
+CAR-1037,Toyota,RAV4,2018,618000.0,82000.0,Diesel,Automatic,Silver,MANSOURA,4/25/2024
+CAR-1038,Fiat,Tipo,2022,570000.0,64000.0,Electric,Automatic,Blue,Port Said,5/20/2025
+CAR-1039, nissan ,Qashqai,2012,611000.0,112000.0,Hybrid,Manual,Blue,Tanta,10/11/2024
+CAR-1040,Mitsubishi,Lancer,2021,573000.0,,Petrol,Automatic,Black,Luxor,7/31/2025
+CAR-1041,Skoda,Octavia,2016,608000.0,119000.0,Petrol,Manual,Blue,Giza,8/31/2024
+CAR-1042,Skoda,Octavia,2013,,212000.0,Electric,Automatic,White,MANSOURA,11/1/2025
+CAR-1043,Kia,Cerato,2025,585000.0,10000.0,Diesel,Automatic,Blue,Cairo,1/12/2024
+CAR-1044,Hyundai,Accent,2017,638000.0,118000.0,Electric,Automatic,Red,Alexandria,7/6/2025
+CAR-1045,Chevrolet,Aveo,2017,553000.0,128000.0,Petrol,Automatic,Grey,Mansoura,2/1/2025
+CAR-1046,Mercedes,C180,2010,587000.0,264000.0,Electric,Automatic,Beige,Aswan,8/5/2025
+CAR-1047,Skoda,Octavia,2020,539000.0,65000.0,Electric,Automatic,Blue,Giza,4/11/2024
+CAR-1048,Kia,Cerato,2017,595000.0,80000.0,Hybrid,Automatic,Silver,Cairo,11/13/2024
+CAR-1049,Chevrolet,Optra,2012,604000.0,206000.0,Hybrid,Automatic,Beige,Tanta,12/16/2024
+CAR-1050,Renault,Logan,2010,591000.0,137000.0,Petrol,Manual,Red,Aswan,3/15/2025
+CAR-1051,Hyundai,Tucson,2025,588000.0,16000.0,Electric,Automatic,Grey,Port Said,6/14/2025
+CAR-1052,Mitsubishi,Lancer,2012,660000.0,156000.0,Hybrid,Automatic,Silver,Alexandria,3/25/2025
+CAR-1053,Renault,Megane,2018,664000.0,148000.0,Hybrid,Manual,Silver,Alexandria,1/25/2025
+CAR-1054,Honda,Civic,2018,545000.0,125000.0,Diesel,Automatic,White,Cairo,7/24/2024
+CAR-1055,BMW,320i,2022,653000.0,65000.0,Hybrid,Automatic,Red,Giza,2/15/2024
+CAR-1056,Renault,Logan,2012,522000.0,143000.0,Hybrid,Automatic,Grey,Luxor,3/8/2024
+CAR-1057,Kia,Rio,2017,567000.0,140000.0,Petrol,Automatic,Beige,Port Said,5/10/2024
+CAR-1058,Renault,Megane,2020,592000.0,64000.0,Hybrid,Manual,Silver,Alexandria,3/5/2025
+CAR-1059,Toyota,Corolla,2011,605000.0,151000.0,Petrol,Automatic,Silver,Aswan,8/20/2024
+CAR-1060,Chevrolet,Optra,2017,553000.0,141000.0,Diesel,Automatic,Red,Giza,4/17/2024
+CAR-1061,Renault,Megane,2018,567000.0,86000.0,Diesel,Manual,Grey,Luxor,6/27/2025
+CAR-1062,Renault,Megane,2015,603000.0,119000.0,Hybrid,Automatic,Black,Mansoura,10/8/2025
+CAR-1063,Honda,Civic,2014,569000.0,236000.0,Petrol,Manual,Silver,Aswan,10/4/2025
+CAR-1064, kia ,Cerato,2016,571000.0,107000.0,Petrol,Manual,Black,Giza,4/9/2024
+CAR-1065,Kia,Rio,2022,8100000.0,58000.0,Hybrid,Automatic,Black,Mansoura,3/7/2025
+CAR-1066,Chevrolet,Aveo,2010,642000.0,173000.0,Electric,Automatic,Beige,Aswan,8/6/2025
+CAR-1067,Hyundai,Elantra,2020,597000.0,112000.0,Petrol,Automatic,White,Cairo,7/12/2024
+CAR-1068,Toyota,Yaris,2025,601000.0,11000.0,Petrol,Manual,Black,Alexandria,7/7/2024
+CAR-1069,Nissan,Sunny,2013,599000.0,111000.0,Electric,Automatic,White,Giza,5/17/2024
+CAR-1070,Nissan,Qashqai,2022,580000.0,58000.0,Petrol,Automatic,Black,Aswan,6/11/2025
+CAR-1071,Toyota,Corolla,2011,577000.0,162000.0,Diesel,Automatic,Silver,Aswan,7/4/2024
+CAR-1072,Chevrolet,Aveo,2016,553000.0,102000.0,Hybrid,Manual,Silver,Giza,4/7/2024
+CAR-1073,Mercedes,C180,2022,629000.0,69000.0,Hybrid,Automatic,Silver,Tanta,7/14/2024
+CAR-1074,Kia,Rio,2013,596000.0,256000.0,Diesel,Manual,Silver,Aswan,6/12/2024
+CAR-1075,Fiat,Tipo,2015,594000.0,120000.0,Petrol,Automatic,Silver,Port Said,7/8/2024
+CAR-1076,Hyundai,Elantra,2010,609000.0,287000.0,Petrol,Manual,Silver,Tanta,9/30/2025
+CAR-1077,Nissan,Qashqai,2016,624000.0,142000.0,Petrol,Automatic,White,Luxor,8/6/2025
+CAR-1078,Renault,Megane,2025,,11000.0,Diesel,Automatic,White,Giza,5/2/2024
+CAR-1079,BMW,320i,2013,588000.0,148000.0,Diesel,Automatic,Red,Cairo,9/19/2024
+CAR-1080,Kia,Cerato,2022,582000.0,36000.0,Petrol,Automatic,Silver,Luxor,9/21/2024
+CAR-1081,Renault,Megane,2013,609000.0,192000.0,Petrol,Automatic,Red,Cairo,10/22/2025
+CAR-1082,Chevrolet,Aveo,2015,562000.0,168000.0,Diesel,Automatic,Red,Cairo,6/22/2024
+CAR-1083,Fiat,Tipo,2025,657000.0,12000.0,Diesel,Automatic,Silver,Aswan,6/23/2025
+CAR-1084,Renault,Megane,2019,642000.0,128000.0,Hybrid,Automatic,Blue,Tanta,10/3/2024
+CAR-1085,Toyota,Corolla,2010,631000.0,,Petrol,Automatic,Black,Luxor,8/22/2025
+CAR-1086,Chevrolet,Aveo,2011,595000.0,296000.0,Petrol,Automatic,Blue,Aswan,2/11/2025
+CAR-1087,Toyota,RAV4,2017,633000.0,174000.0,Petrol,Manual,White,Giza,5/4/2025
+CAR-1088,Skoda,Octavia,2014,647000.0,138000.0,Electric,Manual,White,Luxor,9/10/2025
+CAR-1089, skoda ,Octavia,2013,140000.0,109000.0,Hybrid,Manual,White,Aswan,12/31/2024
+CAR-1090,Skoda,Octavia,2014,587000.0,172000.0,Hybrid,Automatic,Blue,Luxor,4/11/2025
+CAR-1091,Chevrolet,Optra,2014,524000.0,234000.0,Petrol,Automatic,White,Tanta,5/11/2024
+CAR-1092,Renault,Megane,2021,643000.0,60000.0,Electric,Automatic,Red,Mansoura,9/16/2025
+CAR-1093, mercedes ,C180,2018,584000.0,91000.0,Petrol,Automatic,Blue,Mansoura,7/13/2024
+CAR-1094,Toyota,Yaris,2011,562000.0,179000.0,Diesel,Manual,Red,Cairo,9/22/2024
+CAR-1095,Hyundai,Elantra,2017,640000.0,109000.0,Petrol,Automatic,Black,Mansoura,3/15/2024
+CAR-1096,Mercedes,C180,2021,615000.0,77000.0,Petrol,Automatic,Silver,Port Said,12/28/2024
+CAR-1097,Hyundai,Tucson,2012,536000.0,132000.0,Hybrid,Manual,Grey,Luxor,4/3/2025
+CAR-1098, kia ,Rio,2022,596000.0,40000.0,Petrol,Automatic,Beige,Aswan,1/12/2025
+CAR-1099,Nissan,Sunny,2015,588000.0,200000.0,Hybrid,Manual,Grey,Aswan,1/13/2025
+CAR-1100,Toyota,RAV4,2012,645000.0,,Diesel,Automatic,Grey,Tanta,8/4/2025
+CAR-1005,Nissan,Qashqai,2024,515000.0,21000.0,Petrol,Automatic,Silver,Port Said,6/15/2025
+CAR-1018,Chevrolet,Aveo,2015,583000.0,110000.0,Petrol,Automatic,Black,Mansoura,11/14/2024
