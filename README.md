@@ -4,7 +4,7 @@ Data cleaning and outlier analysis of a used cars sales dataset with pandas, wit
 
 ## Steps
 
-1. Input data: read the raw file cars_sale_v3.csv.
+1. Input data: read the raw file cars_sale.csv.
 2. Cleaning columns: fix the column names, strip the text columns and unify the writing of brands, models and cities.
 3. Types: convert price, mileage, year and sale date to the right types.
 4. Missing values: fill the price with the median of the same model and year, and the mileage with the median of the same year.
